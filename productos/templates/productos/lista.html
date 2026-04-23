@@ -1,0 +1,13 @@
+<h1>Productos</h1>
+
+<a href="/crear/">Crear producto</a>
+
+<ul>
+{% for p in productos %}
+    <li>
+        {{ p.nombre }} - {{ p.precio }}
+        <a href="/editar/{{ p.id }}">Editar</a>
+        <a href="/eliminar/{{ p.id }}">Eliminar</a>
+    </li>
+{% endfor %}
+</ul>
